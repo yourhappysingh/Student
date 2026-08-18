@@ -1,0 +1,6 @@
+{
+  "name": "UK Student Journey",
+  "description": "India se UK tak — Your Complete Student Journey platform featuring course discovery, visa tracker, budget calculator, accommodation, arrival guide, CV builder, and AI concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
